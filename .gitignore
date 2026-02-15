@@ -1,0 +1,13 @@
+# Arquivos de ambiente (Senhas e Chaves)
+.env
+
+# Diretórios temporários e de sistema
+__pycache__/
+*.pyc
+
+# Banco de dados vetorial (Melhor recriar localmente do que subir o binário)
+db/
+chroma_db/
+
+# Arquivos do sistema operacional
+.DS_Store
